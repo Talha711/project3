@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" type="image/png" href="homepicture/check.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="blog-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+<div id="pageLoader">
+  <div class="top-line"></div>
+  <div class="loader-wrap">
+    <div class="circle-spin"></div>
+    <img src="homepicture/loder-logo.png" alt="Loading">
+  </div>
+</div>
+
+    <div class="home" id="topSection">
+        <header class="site-header">
+            <div class="top-strip">
+                <div class="contact-left">+(123) 1234-567-8901 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; info@domain.com &nbsp;
+                    &nbsp;
+                    &nbsp; &nbsp; &nbsp; Mon - Sat 8:00 - 17:30, Sunday - CLOSED</div>
+                <div class="top-icons" id="topIcons">
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                    <i class="fab fa-google"></i>
+                </div>
+            </div>
+        </header>
+        <div class="nav-main">
+            <div class="logo"><img src="homepicture/logo.png" alt=""></div>
+
+            <nav class="nav-desktop" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" target="_blank">Home</a></li>
+                    <li><a href="about.html" target="_blank">About</a></li>
+                    <li><a href="projects.html" target="_blank">Projects</a></li>
+                    <li><a href="services.html" target="_blank">Services</a></li>
+                    <li class="has-dropdown">
+                        <a href="blog.html" target="_blank">Blog</a>
+                        <div class="dropdown">
+                            <a href="blog.html" target="_blank">Blog</a>
+                            <a href="blog-detail.html" target="_blank">Blog Detail</a>
+                        </div>
+                    </li>
+
+                    <li class="has-dropdown">
+                        <a href="#">Pages</a>
+                        <div class="dropdown">
+                            <a href="element.html" target="_blank">Elements</a>
+                            <a href="project-detail.html" target="_blank">Project Details</a>
+                            <a href="service-detail.html" target="_blank">Service Details</a>
+                        </div>
+                    <li><a href="contact.html" target="_blank">Contact</a></li>
+                    </li>
+                </ul>
+
+            </nav>
+            <div class="contact-btn"><a href="#">Contact Now</a></div>
+            <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="fa fa-bars"></i></button>
+        </div>
+        <aside class="sidebar" id="sidebar" aria-hidden="true">
+            <div class="sidebar-close" id="sidebarClose"><i class="fa fa-times"></i></div>
+            <ul class="side-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="side-has">
+                    <div class="side-head">Blog <button class="side-toggle" data-target="sideBlog">+</button></div>
+                    <div class="side-sub" id="sideBlog">
+                        <a href="blog.html" target="_blank">Blog</a>
+                        <a href="blog-detail.html" target="_blank">Blog Detail</a>
+                    </div>
+                </li>
+
+                <li class="side-has">
+                    <div class="side-head">Pages <button class="side-toggle" data-target="sidePages">+</button></div>
+                    <div class="side-sub" id="sidePages">
+                        <a href="element.html" target="_blank">Elements</a>
+                        <a href="project-detail.html" target="_blank">Project Details</a>
+                        <a href="service-detail.html" target="_blank">Service Details</a>
+                    </div>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </aside>
+        <header class="header-default" id="headerDefault">
+
+            <div class="main-nav">
+                <div class="logo"><img src="homepicture/logo.png" alt=""></div>
+
+                <nav class="nav-desktop" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html" target="_blank">Home</a></li>
+                        <li><a href="about.html" target="_blank">About</a></li>
+                        <li><a href="projects.html" target="_blank">Projects</a></li>
+                        <li><a href="services.html" target="_blank">Services</a></li>
+                        <li class="has-dropdown">
+                            <a href="blog.html" target="_blank">Blog</a>
+                            <div class="dropdown">
+                                <a href="blog.html" target="_blank">Blog</a>
+                                <a href="blog-detail.html" target="_blank">Blog Detail</a>
+                            </div>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="#">Pages</a>
+                            <div class="dropdown">
+                                <a href="element.html" target="_blank">Elements</a>
+                                <a href="project-detail.html" target="_blank">Project Details</a>
+                                <a href="service-detail.html" target="_blank">Service Details</a>
+                            </div>
+                        <li><a href="contact.html" target="_blank">Contact</a></li>
+                        </li>
+                    </ul>
+            </div>
+        </header>
+        <header class="header-sticky" id="headerSticky">
+            <div class="main-nav">
+                <div class="logo"><img src="homepicture/logo.png" alt=""></div>
+
+                <nav class="nav-desktop" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="index.html" target="_blank">Home</a></li>
+                        <li><a href="about.html" target="_blank">About</a></li>
+                        <li><a href="projects.html" target="_blank">Projects</a></li>
+                        <li><a href="services.html" target="_blank">Services</a></li>
+                        <li class="has-dropdown">
+                            <a href="blog.html" target="_blank">Blog</a>
+                            <div class="dropdown">
+                                <a href="blog.html" target="_blank">Blog</a>
+                                <a href="blog-detail.html" target="_blank">Blog Detail</a>
+                            </div>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="#">Pages</a>
+                            <div class="dropdown">
+                                <a href="element.html" target="_blank">Elements</a>
+                                <a href="project-detail.html" target="_blank">Project Details</a>
+                                <a href="service-detail.html" target="_blank">Service Details</a>
+                            </div>
+                        <li><a href="contact.html" target="_blank">Contact</a></li>
+                        </li>
+                    </ul>
+            </div>
+            <div class="contact-btn"><a href="#">Contact Now</a></div>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="hero-inner">
+                    <h1 class="hero-title">
+                        <span class="adv"> SINGLE BLOG</span>
+                    </h1>
+                    <div class="hero-small">HOME &nbsp;&nbsp; / &nbsp;&nbsp; SINGLE BLOG</div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="blog-wrapper" id="top">
+        <div class="blog-main">
+            <img src="bdpic/single_blog_1.png" class="blog-img">
+
+            <h1>Second divided from form fish beast made every of seas all gathered us saying he our</h1>
+
+            <div class="blog-meta">
+                <a href=""><i class="fa-solid fa-user"></i> &nbsp;&nbsp;Travel, Lifestyle
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href=""><i class="fa-solid fa-comments"></i>&nbsp;&nbsp;03 Comments</a>
+            </div>
+
+            <p>
+                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
+                have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the
+                camp price. However, who has the willpower
+            </p>
+            <p>
+                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
+                have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the
+                camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has
+                the willpower to actually
+            </p>
+            <div class="quote-box">
+                <p>
+                    MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
+                    have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of
+                    the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training.
+                </p>
+            </div>
+            <p>
+                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
+                have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the
+                camp price. However, who has the willpower
+            </p>
+            <p class="bline">
+                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
+                have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the
+                camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has
+                the willpower to actually
+            </p>
+            <div class="blog-like">
+                <i class="fa-solid fa-heart"></i>&nbsp;&nbsp;&nbsp; Lily and 4 people like this
+            </div>
+        </div>
+        <aside class="blog-sidebar">
+            <div class="side-box">
+                <div class="Q">
+                    <input type="text" placeholder="Search Keyword">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="btn7">
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="side-box2">
+                <h3>Category</h3>
+                <ul class="scroll-top-links">
+                    <li><a href="#">Restaurant food (37)</a></li>
+                    <li><a href="#">Travel news (10)</a></li>
+                    <li><a href="#">Modern technology (03)</a></li>
+                    <li><a href="#">Product (11)</a></li>
+                    <li><a href="#">Inspiration (21)</a></li>
+                    <li><a href="#">Health Care (21)</a></li>
+                </ul>
+            </div>
+
+            <div class="side-box3">
+                <h3>Recent Post</h3>
+
+                <div class="recent-item">
+                    <a href="#" class="scroll-top">
+                        <img src="bdpic/post_1.png">
+                        <div class="spanp">
+                            <p>From life was you fish...</p>
+                            <span>January 12, 2019</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="recent-item">
+                    <a href="#" class="scroll-top">
+                        <img src="bdpic/post_2.png">
+                        <div class="spanp">
+                            <p>The Amazing Hubble</p>
+                            <span>02 Hours ago</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="recent-item">
+                    <a href="#" class="scroll-top">
+                        <img src="bdpic/post_3.png">
+                        <div class="spanp">
+                            <p>Astronomy Or Astrology</p>
+                            <span>03 Hours ago</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="recent-item">
+                    <a href="#" class="scroll-top">
+                        <img src="bdpic/post_4.png">
+                        <div class="spanp">
+                            <p>Asteroids telescope</p>
+                            <span>01 Hours ago</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <div class="bd-wrapper">
+
+        <div class="bd-left">
+
+            <div class="bd-nav">
+                <div class="bd-nav-item scrollToTop">
+                    <div class="bd-thumb">
+                        <img src="bdpic/preview.png">
+                        <div class="bd-overlay">
+                            <span class="bd-arrow"><i class="fa-solid fa-arrow-down fa-rotate-90"></i></span>
+                        </div>
+                    </div>
+                    <div>
+                        <small>Prev Post</small>
+                        <h4 class="scrollToTop">Space The Final Frontier</h4>
+                    </div>
+                </div>
+
+                <div class="bd-nav-item scrollToTop alignleft">
+                    <div>
+                        <small>Next Post</small>
+                        <h4 class="scrollToTop">Telescopes 101</h4>
+                    </div>
+                    <div class="bd-thumb">
+                        <img src="bdpic/next.png">
+                        <div class="bd-overlay">
+                            <span class="bd-arrow"><i class="fa-solid fa-arrow-down fa-rotate-270"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bbottom">
+                <div class="bd-author">
+                    <img src="bdpic/author.png">
+                    <div class="author-content">
+                        <h4>Harvard milan</h4>
+                        <p>Second divided from form fish beast made. Every of seas all gathered use saying you're, he
+                            our
+                            dominion twon Second divided from</p>
+                    </div>
+                </div>
+            </div>
+            <h3 class="bd-comment-title">05 Comments</h3>
+
+            <div class="bd-comment">
+                <img src="bdpic/comment_1.png">
+                <div class="bd-comment-body">
+                    <p>Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed,
+                        give fill lesser bearing multiply sea night grass fourth day sea lesser</p>
+                   <strong class="scrollToTop"><a href="">Emily Blunt</a></strong>
+                    <span>December 4, 2017 at 3:12 pm</span>
+                    <a class="bd-reply scrollToTop">REPLY</a>
+                </div>
+            </div>
+            <div class="bd-comment">
+                <img src="bdpic/comment_2.png">
+                <div class="bd-comment-body">
+                    <p>Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed,
+                        give fill lesser bearing multiply sea night grass fourth day sea lesser</p>
+                        <strong class="scrollToTop"><a href="">Emily Blunt</a></strong>
+                    <span>December 4, 2017 at 3:12 pm</span>
+                    <a class="bd-reply scrollToTop">REPLY</a>
+                </div>
+            </div>
+            <div class="bd-comment bbottom2">
+                <img src="bdpic/comment_3.png">
+                <div class="bd-comment-body">
+                    <p>Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed,
+                        give fill lesser bearing multiply sea night grass fourth day sea lesser</p>
+                    <strong class="scrollToTop"><a href="">Emily Blunt</a></strong>
+                    <span>December 4, 2017 at 3:12 pm</span>
+                    <a class="bd-reply scrollToTop">REPLY</a>
+                </div>
+            </div>
+
+        </div>
+        <aside class="bd-right">
+
+            <div class="bd-widget">
+                <h3>Tag Clouds</h3>
+                <div class="bd-tags">
+                    <a href="">project</a>
+                    <a href="">love</a>
+                    <a href="">technology</a>
+                    <a href="">travel</a>
+                    <a href="">restaurant</a>
+                    <a href="">life style</a>
+                    <a href="">design</a>
+                    <a href="">illustration</a>
+                </div>
+            </div>
+
+            <div class="bd-widget">
+                <h3>Instagram Feeds</h3>
+                <div class="bd-insta">
+                    <img src="bdpic/post_5.png" class="scrollToTop">
+                    <img src="bdpic/post_6.png" class="scrollToTop">
+                    <img src="bdpic/post_7.png" class="scrollToTop">
+                    <img src="bdpic/post_8.png" class="scrollToTop">
+                    <img src="bdpic/post_9.png" class="scrollToTop">
+                    <img src="bdpic/post_10.png" class="scrollToTop">
+                </div>
+            </div>
+
+            <div class="bd-widget">
+                <h3>Newsletter</h3>
+                <input type="email" placeholder="Enter email">
+                <button class="scrollToTop">SUBSCRIBE</button>
+            </div>
+
+        </aside>
+    </div>
+    <section class="reply-section">
+  <div class="reply-container">
+    <h2 class="reply-title">Leave a Reply</h2>
+
+    <form id="replyForm" class="reply-form">
+      <textarea placeholder="Write Comment" required></textarea>
+
+      <div class="form-row">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+      </div>
+
+      <input type="url" placeholder="Website">
+
+      <button type="submit" class="send-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+ <div class="footer-line"><img src="homepicture/arrow_testimonial.png (1).webp" alt=""></div>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box1">
+            <img src="homepicture/logo2_footer.png" class="flogo" alt="Logo" onclick="location.reload()">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore.
+            </p>
+        </div>
+        <div class="footer-box4">
+            <h3>Quick Links</h3>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Projects</a>
+                <a href="#">Contact Us</a>
+          </div>
+        <div class="footer-box2">
+            <h3>Contact</h3>
+
+            <p>198 West 21th Street, Suite 721 New York, NY 10010</p>
+
+            <p><a href="#">Phone: +95 (0) 123 456 789</a></p>
+            <p><a href="#">Cell: +95 (0) 123 456 789</a></p>
+
+            
+        </div>
+        <div class="signup-box">
+          <div class="email">
+            <input type="email" placeholder="Email Address">
+            <button>Sign Up</button>
+            </div>
+            <img src="homepicture/map-footer.png" class="map-img" alt="World Map">
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        Copyright ©2025 All rights reserved | This template is made with ❤️ by &nbsp; <a href="https://colorlib.com/">Colorlib</a>
+    </p>
+</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
